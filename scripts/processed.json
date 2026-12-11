@@ -103,9 +103,13 @@
     "20d94e063a37c246831944835def1adb": {
       "source_url": "https://docs.anthropic.com/en/docs/claude-code/overview",
       "fetched_at": "2026-12-03T23:57:25.219492+00:00"
+    },
+    "1ef0da05e947c7b9e0fa89907fac265c": {
+      "source_url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+      "fetched_at": "2026-12-11T13:52:42.562665+00:00"
     }
   },
   "last_github_sha": {
-    "claude-code-docs": "291c1fc012bc8f9bc4845ce408e401bff8b05dbf"
+    "claude-code-docs": "60c5be488794b0b88473ba56ddf8653690572753"
   }
 }
